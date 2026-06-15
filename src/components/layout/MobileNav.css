@@ -1,0 +1,65 @@
+/* ── Mobile Bottom Nav ───────────────────────────────────── */
+.mobile-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: var(--mobile-nav-height);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding-bottom: env(safe-area-inset-bottom, 0);
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.mobile-nav__item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: var(--space-xs) var(--space-sm);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  transition: color var(--transition-fast);
+  position: relative;
+  border-radius: var(--radius-md);
+}
+
+.mobile-nav__item--active {
+  color: var(--accent-violet);
+}
+
+.mobile-nav__item:active {
+  transform: scale(0.95);
+}
+
+.mobile-nav__cart {
+  position: relative;
+}
+
+.mobile-nav__badge {
+  position: absolute;
+  top: 0;
+  right: 4px;
+  min-width: 16px;
+  height: 16px;
+  padding: 0 4px;
+  border-radius: var(--radius-full);
+  background: var(--accent-violet);
+  color: #fff;
+  font-size: 0.625rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+/* Add bottom padding to body when mobile nav is visible */
+@media (max-width: 639px) {
+  body {
+    padding-bottom: var(--mobile-nav-height);
+  }
+}

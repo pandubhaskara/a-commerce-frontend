@@ -1,0 +1,332 @@
+/* ── Product Detail Page ───────────────────────────────────── */
+.product-detail-page {
+  padding-top: var(--space-2xl);
+  padding-bottom: var(--space-4xl);
+}
+
+.product-detail-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4xl);
+  margin-bottom: var(--space-4xl);
+}
+
+/* ── Gallery ──────────────────────────────────────────────── */
+.product-gallery {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.main-image-container {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  background: var(--bg-surface);
+  position: relative;
+}
+
+.main-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-slow);
+}
+
+.main-image-container:hover .main-image {
+  transform: scale(1.05);
+}
+
+.thumbnail-list {
+  display: flex;
+  gap: var(--space-md);
+}
+
+.thumbnail-btn {
+  width: 80px;
+  height: 80px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: var(--bg-surface);
+  border: 2px solid transparent;
+  transition: border-color var(--transition-fast);
+  flex-shrink: 0;
+}
+
+.thumbnail-btn.active {
+  border-color: var(--accent-violet);
+}
+
+.thumbnail-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ── Info Area ────────────────────────────────────────────── */
+.product-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.product-meta-top {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  margin-bottom: var(--space-sm);
+}
+
+.rating-container {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  font-size: 0.875rem;
+}
+
+.rating-score {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.rating-count {
+  color: var(--text-muted);
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.product-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: var(--space-md);
+  color: var(--text-primary);
+}
+
+.price-container {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  margin-bottom: var(--space-xl);
+}
+
+.product-price {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.product-description {
+  color: var(--text-secondary);
+  font-size: 1.0625rem;
+  margin-bottom: var(--space-2xl);
+  line-height: 1.7;
+}
+
+/* ── Options ──────────────────────────────────────────────── */
+.options-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+  margin-bottom: var(--space-2xl);
+}
+
+.option-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.option-label {
+  font-weight: 600;
+  font-size: 0.9375rem;
+  display: flex;
+  gap: var(--space-xs);
+}
+
+.option-value {
+  color: var(--text-muted);
+  font-weight: 400;
+}
+
+.color-options {
+  display: flex;
+  gap: var(--space-sm);
+}
+
+.color-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-full);
+  border: 2px solid var(--bg-primary);
+  outline: 2px solid rgba(255, 255, 255, 0.1);
+  transition: all var(--transition-fast);
+}
+
+.color-btn.active {
+  outline-color: var(--accent-violet);
+  transform: scale(1.1);
+}
+
+.quantity-selector {
+  display: inline-flex;
+  align-items: center;
+  background: var(--bg-surface);
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  height: 48px;
+  width: max-content;
+}
+
+.qty-btn {
+  width: 48px;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-secondary);
+  transition: color var(--transition-fast), background var(--transition-fast);
+}
+
+.qty-btn:hover {
+  color: var(--text-primary);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.qty-value {
+  width: 40px;
+  text-align: center;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+/* ── Actions ──────────────────────────────────────────────── */
+.action-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  margin-bottom: var(--space-2xl);
+}
+
+.btn-add-to-cart {
+  width: 100%;
+  height: 56px;
+  background: var(--accent-violet);
+  color: white;
+  font-size: 1.0625rem;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  transition: background var(--transition-fast);
+  font-weight: 600;
+}
+
+.btn-add-to-cart:hover {
+  background: var(--accent-violet-hover);
+}
+
+.btn-buy-now {
+  width: 100%;
+  height: 56px;
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  border: 1px solid var(--accent-cyan);
+  font-size: 1.0625rem;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  transition: all var(--transition-fast);
+}
+
+.btn-buy-now:hover {
+  background: rgba(6, 182, 212, 0.1);
+}
+
+/* ── Features List ────────────────────────────────────────── */
+.features-list {
+  display: flex;
+  gap: var(--space-xl);
+  padding-top: var(--space-lg);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.feature-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+}
+
+.feature-item svg {
+  color: var(--text-muted);
+}
+
+/* ── Tabs Section ─────────────────────────────────────────── */
+.product-tabs-section {
+  margin-bottom: var(--space-4xl);
+}
+
+.tabs-nav {
+  display: flex;
+  gap: var(--space-xl);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  margin-bottom: var(--space-2xl);
+}
+
+.tab-btn {
+  padding: var(--space-md) 0;
+  color: var(--text-muted);
+  font-weight: 600;
+  font-size: 0.9375rem;
+  border-bottom: 2px solid transparent;
+  transition: all var(--transition-fast);
+}
+
+.tab-btn:hover {
+  color: var(--text-primary);
+}
+
+.tab-btn.active {
+  color: var(--accent-violet);
+  border-bottom-color: var(--accent-violet);
+}
+
+.tab-content {
+  color: var(--text-secondary);
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  max-width: 800px;
+}
+
+/* ── Responsive ───────────────────────────────────────────── */
+@media (max-width: 1023px) {
+  .product-detail-container {
+    grid-template-columns: 1fr;
+    gap: var(--space-2xl);
+  }
+}
+
+@media (max-width: 639px) {
+  .product-title {
+    font-size: 2rem;
+  }
+  
+  .features-list {
+    flex-direction: column;
+    gap: var(--space-md);
+  }
+  
+  .tabs-nav {
+    gap: var(--space-md);
+    overflow-x: auto;
+    white-space: nowrap;
+    padding-bottom: 2px;
+  }
+  
+  .tabs-nav::-webkit-scrollbar {
+    height: 0;
+  }
+}
